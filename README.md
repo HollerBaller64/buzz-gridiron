@@ -3,7 +3,7 @@
 **A Vibrating-Gridiron Simulation** — an homage to 1970s electric football.
 Flip the switch, watch the buzz, and see where the little men wander.
 
-**▶ Play now:** https://YOUR-USERNAME.github.io/buzz-gridiron/
+**▶ Play now:** https://hollerballer64.github.io/buzz-gridiron/
 *(no install, no account, no ads — runs entirely in your browser, desktop or phone)*
 
 ---
